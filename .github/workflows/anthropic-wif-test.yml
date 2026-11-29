@@ -1,6 +1,0 @@
-cd ~/Claude702/NetWidget
-mkdir -p .github/workflows
-pbpaste > .github/workflows/anthropic-wif-test.yml
-git add .github/workflows/anthropic-wif-test.yml
-git commit -m "Add Anthropic workload identity test workflow"
-git push
